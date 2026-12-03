@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: DaftarKartu
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5554008612525985043
+  m_GuidHigh: 15420321370658997127
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5359125044856525527
+      m_GuidHigh: 13505224433286356404
+    m_SerializedTextureGuid:
+      m_GuidLow: 11719688429618315155
+      m_GuidHigh: 900467924271615848
+    m_Size: {x: 0.09, y: 0.126}
+    m_SpecifySize: 1
+    m_Name: marker-kuarsa
+    m_Texture: {fileID: 2800000, guid: 7da7bf93b288a2a468cfd765ce1a7f0c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5310244807794884643
+      m_GuidHigh: 10315841181684295871
+    m_SerializedTextureGuid:
+      m_GuidLow: 14741471426198340594
+      m_GuidHigh: 14653079183395913560
+    m_Size: {x: 0.09, y: 0.126}
+    m_SpecifySize: 1
+    m_Name: marker-zamrud
+    m_Texture: {fileID: 2800000, guid: 911f83f23a28cc9458fffbc7e1315acb, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4807991729658507849
+      m_GuidHigh: 10232446826960096153
+    m_SerializedTextureGuid:
+      m_GuidLow: 2789132907814086588
+      m_GuidHigh: 9825548146546381723
+    m_Size: {x: 0.09, y: 0.126}
+    m_SpecifySize: 1
+    m_Name: marker-biotite
+    m_Texture: {fileID: 2800000, guid: 299c67bcfd9a26b49b136536fb5b5b88, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5543385186830267385
+      m_GuidHigh: 16749719863007346877
+    m_SerializedTextureGuid:
+      m_GuidLow: 16115213786066754702
+      m_GuidHigh: 5544005749219777256
+    m_Size: {x: 0.09, y: 0.126}
+    m_SpecifySize: 1
+    m_Name: marker-homoerectus
+    m_Texture: {fileID: 2800000, guid: 6dfc9c8ebd8edfa4e8daf702db43f04c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5735109473734839602
+      m_GuidHigh: 2108119005946361011
+    m_SerializedTextureGuid:
+      m_GuidLow: 13097820114221703144
+      m_GuidHigh: 8886997372175230792
+    m_Size: {x: 0.09, y: 0.126}
+    m_SpecifySize: 1
+    m_Name: marker-gajah
+    m_Texture: {fileID: 2800000, guid: a8269fe8cdffb5c448a7555006f5547b, type: 3}
